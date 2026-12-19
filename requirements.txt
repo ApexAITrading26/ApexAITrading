@@ -1,0 +1,2 @@
+# APEX AI TRADING
+# El bot utiliza Python estándar; no requiere paquetes externos por ahora.
